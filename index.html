@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicolás Urquiza - Portafolio de Arte</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #121212;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 40px 0 20px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    p.subtitle {
+      color: #aaa;
+      font-size: 1rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+    .card {
+      background: #1e1e1e;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #333;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-info {
+      padding: 15px;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 0.85rem;
+      color: #aaa;
+      line-height: 1.4;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #666;
+      font-size: 0.85rem;
+      border-top: 1px solid #222;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NICOLÁS URQUIZA</h1>
+    <p class="subtitle">Obras Originales & Pintura</p>
+  </header>
+
+  <main class="gallery">
+
+    <!-- OBRA 1 -->
+    <div class="card">
+      <img src="img/2 caballos Serie Salvaje.jpg" alt="2 caballos Serie Salvaje">
+      <div class="card-info">
+        <h2 class="card-title">2 Caballos - Serie Salvaje</h2>
+        <p class="card-desc">Técnica mixta / Dibujo</p>
+      </div>
+    </div>
+
+    <!-- OBRA 2 -->
+    <div class="card">
+      <img src="img/acuarela recien casados.jpg" alt="Acuarela recién casados">
+      <div class="card-info">
+        <h2 class="card-title">Acuarela Recién Casados</h2>
+        <p class="card-desc">Acuarela sobre papel</p>
+      </div>
+    </div>
+
+    <!-- OBRA 3 -->
+    <div class="card">
+      <img src="img/Autorretrato Sueños de Artista.jpg" alt="Autorretrato Sueños de Artista">
+      <div class="card-info">
+        <h2 class="card-title">Autorretrato Sueños de Artista</h2>
+        <p class="card-desc">Pintura original</p>
+      </div>
+    </div>
+
+    <!-- Agrega aquí más bloques <div class="card"> para las demás imágenes -->
+
+  </main>
+
+  <footer>
+    <p>&copy; Nicolás Urquiza. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
